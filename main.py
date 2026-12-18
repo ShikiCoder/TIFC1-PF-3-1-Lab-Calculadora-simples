@@ -1,37 +1,37 @@
-CALCULADORA = str("s")
+calculadora = str("s")
 
-while CALCULADORA == "s":
+while calculadora == "s":
     print("=== CALCULADORA ===")
     print("1 - Adição")
     print("2 - Subtração")
     print("3 - Multiplicação")
     print("4 - Divisão")
 
-    OPERACAO = int(input("Escolha a operação desejada: "))
-    NUMERO_1 = float(input("Digite o primeiro número: "))
-    NUMERO_2 = float(input("Digite o segundo número: "))
+    operacao = int(input("Escolha a operação desejada: "))
+    numero_1 = float(input("Digite o primeiro número: "))
+    numero_2 = float(input("Digite o segundo número: "))
 
-    if OPERACAO == 1:
-        RESULTADO = NUMERO_1 + NUMERO_2
-        print("Resultado:", RESULTADO)
-    elif OPERACAO == 2:
-        RESULTADO = NUMERO_1 - NUMERO_2
-        print("Resultado:", RESULTADO)
-    elif OPERACAO == 3:
-        RESULTADO = NUMERO_1 * NUMERO_2
-        print("Resultado:", RESULTADO)
-    elif OPERACAO == 4:
-        if NUMERO_2 == 0:
+    if operacao == 1:
+        resultado = numero_1 + numero_2
+        print("Resultado:", resultado)
+    elif operacao == 2:
+        resultado = numero_1 - numero_2
+        print("Resultado:", resultado)
+    elif operacao == 3:
+        resultado = numero_1 * numero_2
+        print("Resultado:", resultado)
+    elif operacao == 4:
+        if numero_2 == 0:
             print("Não é possível dividir por zero.")
         else:
-            RESULTADO = NUMERO_1 / NUMERO_2
-            print("Resultado:", RESULTADO)
+            resultado = numero_1 / numero_2
+            print("Resultado:", resultado)
     else:
         print("Operação inválida.")
 
-    RETORNO = str(input("Deseja continuar? (s/n): "))
-    if RETORNO == "s":
-        CALCULADORA = "s"
+    retorno = str(input("Deseja continuar? (s/n): "))
+    if retorno == "s":
+        calculadora = "s"
     else:
-        CALCULADORA = "n"
+        calculadora = "n"
         print("Calculadora encerrada.")
